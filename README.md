@@ -1,0 +1,2 @@
+# Pokeroms
+GBC/GBA/NDS
